@@ -1,0 +1,9 @@
+{
+  "name": "kowa-shared",
+  "version": "1.0.0",
+  "description": "Code partagé entre frontend, backend et mobile",
+  "main": "index.js",
+  "keywords": ["shared", "constants", "utils"],
+  "author": "SmartLimb",
+  "license": "UNLICENSED"
+}

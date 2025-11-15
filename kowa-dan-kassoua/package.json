@@ -1,0 +1,31 @@
+{
+  "name": "kowa-dan-kassoua",
+  "version": "1.0.0",
+  "description": "Marketplace informelle pour le secteur informel au Niger",
+  "private": true,
+  "workspaces": [
+    "frontend-web",
+    "backend",
+    "mobile",
+    "shared"
+  ],
+  "scripts": {
+    "dev:web": "cd frontend-web && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:mobile": "cd mobile && npx expo start",
+    "install:all": "npm install && cd frontend-web && npm install && cd ../backend && npm install && cd ../mobile && npm install && cd ../shared && npm install",
+    "clean": "rm -rf node_modules frontend-web/node_modules backend/node_modules mobile/node_modules shared/node_modules",
+    "clean:windows": "rmdir /s /q node_modules frontend-web\\node_modules backend\\node_modules mobile\\node_modules shared\\node_modules"
+  },
+  "keywords": [
+    "marketplace",
+    "ecommerce",
+    "niger",
+    "informal-sector",
+    "nextjs",
+    "react-native",
+    "nodejs"
+  ],
+  "author": "SmartLimb",
+  "license": "UNLICENSED"
+}
