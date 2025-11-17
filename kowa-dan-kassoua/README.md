@@ -4,7 +4,7 @@
 
 Plateforme de marketplace virtuelle pour le secteur informel au Niger, reliant vendeurs, acheteurs et livreurs avec des fonctionnalités d'IA (reconnaissance d'image, commandes vocales, recommandations).
 
-**Client:** Hassan Maïssoro  
+**Client:** Ganin Gaba  
 **Développeur:** SmartLimb  
 **Date de démarrage:** Novembre 2025
 
